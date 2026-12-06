@@ -51,12 +51,12 @@ export default function Home() {
       <Section className="relative overflow-hidden pt-16 pb-20 lg:pt-24 lg:pb-28">
         <motion.div
           style={{ y: blob1Y }}
-          className="pointer-events-none absolute -top-32 right-[-10%] h-[520px] w-[520px] rounded-full bg-mint/10 blur-3xl"
+          className="pointer-events-none absolute -top-32 right-[-10%] h-[520px] w-[520px] rounded-full bg-primary/10 blur-3xl"
           aria-hidden="true"
         />
         <motion.div
           style={{ y: blob2Y }}
-          className="pointer-events-none absolute top-20 left-[-15%] h-[420px] w-[420px] rounded-full bg-forest/[0.06] blur-3xl"
+          className="pointer-events-none absolute top-20 left-[-15%] h-[420px] w-[420px] rounded-full bg-primary/[0.06] blur-3xl"
           aria-hidden="true"
         />
         <div className="relative grid grid-cols-1 items-center gap-16 lg:grid-cols-[1.1fr_0.9fr]">
@@ -73,14 +73,14 @@ export default function Home() {
             </motion.div>
             <motion.h1
               variants={heroItem}
-              className="text-4xl leading-[1.08] font-display font-bold tracking-tight text-graphite sm:text-5xl lg:text-6xl"
+              className="text-4xl leading-[1.08] font-display font-bold tracking-tight text-text sm:text-5xl lg:text-6xl"
             >
               Technology That Moves Your{" "}
               <span className="text-gradient-brand">Business Forward.</span>
             </motion.h1>
             <motion.p
               variants={heroItem}
-              className="mt-6 max-w-xl text-base leading-relaxed text-graphite/60 sm:text-lg"
+              className="mt-6 max-w-xl text-base leading-relaxed text-text-secondary sm:text-lg"
             >
               We design and develop custom websites, web applications, mobile
               apps, SaaS products, and business software that solve real
@@ -88,7 +88,7 @@ export default function Home() {
             </motion.p>
             <motion.p
               variants={heroItem}
-              className="mt-3 max-w-xl text-base leading-relaxed text-graphite/60 sm:text-lg"
+              className="mt-3 max-w-xl text-base leading-relaxed text-text-secondary sm:text-lg"
             >
               From an early-stage idea to a business-ready digital product,
               we turn your requirements into practical, scalable technology
@@ -106,7 +106,7 @@ export default function Home() {
 
             <motion.p
               variants={heroItem}
-              className="mt-8 text-sm font-semibold tracking-wide text-graphite/40 italic"
+              className="mt-8 text-sm font-semibold tracking-wide text-text-secondary italic"
             >
               Custom Technology. Smarter Operations. Sustainable Growth.
             </motion.p>
@@ -121,10 +121,10 @@ export default function Home() {
             <motion.div
               animate={{ y: [0, -10, 0] }}
               transition={{ duration: 5, repeat: Infinity, ease: "easeInOut" }}
-              className="relative aspect-square w-full max-w-md justify-self-center overflow-hidden rounded-[2rem] bg-forest p-8 shadow-[0_30px_60px_-20px_rgba(12,69,40,0.45)] sm:p-10 lg:justify-self-end"
+              className="relative mx-auto min-h-[320px] w-full max-w-md overflow-hidden rounded-[2rem] border border-border bg-surface p-6 shadow-[0_30px_60px_-20px_rgba(0,0,0,0.6)] sm:aspect-square sm:p-10 lg:mr-0 lg:ml-auto"
             >
               <div
-                className="pointer-events-none absolute inset-0 opacity-[0.07]"
+                className="pointer-events-none absolute inset-0 opacity-[0.06]"
                 style={{
                   backgroundImage:
                     "radial-gradient(circle at 1.5px 1.5px, white 1.5px, transparent 0)",
@@ -133,15 +133,15 @@ export default function Home() {
                 aria-hidden="true"
               />
               <div
-                className="pointer-events-none absolute -right-10 -bottom-10 h-56 w-56 rounded-full bg-mint/30 blur-3xl"
+                className="pointer-events-none absolute -right-10 -bottom-10 h-56 w-56 rounded-full bg-primary/20 blur-3xl"
                 aria-hidden="true"
               />
               <div className="relative flex h-full flex-col justify-between">
                 <div className="flex items-center justify-between">
-                  <span className="rounded-full bg-white/10 px-3 py-1 font-mono text-[11px] font-medium tracking-wide text-white uppercase">
+                  <span className="rounded-full bg-primary-subtle px-3 py-1 font-mono text-[11px] font-medium tracking-wide text-primary uppercase">
                     IyaGrow
                   </span>
-                  <ArrowUpRight className="text-mint-light" size={20} />
+                  <ArrowUpRight className="text-primary" size={20} />
                 </div>
                 <motion.div
                   className="space-y-3"
@@ -160,19 +160,19 @@ export default function Home() {
                         show: { opacity: 1, x: 0, transition: { duration: 0.5, ease: [0.16, 1, 0.3, 1] } },
                       }}
                       whileHover={{ x: 4 }}
-                      className="flex items-center gap-3 rounded-2xl bg-white/[0.08] px-4 py-3 backdrop-blur-sm transition-colors hover:bg-white/[0.12]"
-                      style={{ marginLeft: `${i * 18}px` }}
+                      className="flex items-center gap-3 rounded-2xl border border-border/60 bg-bg/70 px-4 py-3 backdrop-blur-sm transition-colors hover:border-primary/40 hover:bg-surface-hover"
+                      style={{ marginLeft: `${i * 12}px` }}
                     >
-                      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-mint font-mono text-xs font-medium text-white">
+                      <span className="flex h-7 w-7 items-center justify-center rounded-full bg-primary font-mono text-xs font-semibold text-on-primary">
                         {i + 1}
                       </span>
-                      <span className="text-sm font-semibold text-white">
+                      <span className="text-sm font-semibold text-text">
                         {word}
                       </span>
                     </motion.div>
                   ))}
                 </motion.div>
-                <p className="font-mono text-xs font-medium tracking-wide text-white/50">
+                <p className="font-mono text-xs font-medium tracking-wide text-text-secondary">
                   UAE · India · Global Markets
                 </p>
               </div>
@@ -182,7 +182,7 @@ export default function Home() {
       </Section>
 
       {/* TRUST STRIP */}
-      <Section bg="platinum" className="py-8">
+      <Section bg="surface" className="border-t border-border py-8">
         <RevealGroup
           as="div"
           stagger={0.1}
@@ -190,8 +190,8 @@ export default function Home() {
         >
           {trustStrip.map((item) => (
             <RevealItem key={item} className="flex items-center gap-2">
-              <Check size={16} className="text-mint" strokeWidth={3} />
-              <span className="text-sm font-semibold text-graphite/70">
+              <Check size={16} className="text-primary" strokeWidth={3} />
+              <span className="text-sm font-semibold text-text-secondary">
                 {item}
               </span>
             </RevealItem>
@@ -200,17 +200,17 @@ export default function Home() {
       </Section>
 
       {/* MARQUEE */}
-      <div className="overflow-hidden border-y border-graphite/8 bg-white py-5">
+      <div className="overflow-hidden border-y border-border bg-bg py-5">
         <div className="marquee-track">
           {[0, 1].map((loop) => (
             <div key={loop} className="flex shrink-0 items-center" aria-hidden={loop === 1}>
               {services.map((service) => (
                 <span
                   key={service.id}
-                  className="flex items-center gap-8 px-8 font-mono text-sm font-medium tracking-wide text-graphite/35 uppercase"
+                  className="flex items-center gap-8 px-8 font-mono text-sm font-medium tracking-wide text-text-secondary uppercase"
                 >
                   {service.title}
-                  <span className="h-1 w-1 rounded-full bg-mint/50" />
+                  <span className="h-1 w-1 rounded-full bg-primary/60" />
                 </span>
               ))}
             </div>
@@ -223,29 +223,29 @@ export default function Home() {
         <div className="grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-20">
           <Reveal direction="left">
             <Eyebrow>Our Philosophy</Eyebrow>
-            <h2 className="text-3xl font-display font-bold tracking-tight text-graphite sm:text-4xl">
+            <h2 className="text-3xl font-display font-bold tracking-tight text-text sm:text-4xl">
               More Than Code. Technology Built Around Your Business.
             </h2>
           </Reveal>
           <Reveal direction="right" delay={0.1} className="flex flex-col justify-center">
-            <p className="text-base leading-relaxed text-graphite/60 sm:text-lg">
+            <p className="text-base leading-relaxed text-text-secondary sm:text-lg">
               Every business has different challenges. Your technology should
               reflect that.
             </p>
-            <p className="mt-4 text-base leading-relaxed text-graphite/60 sm:text-lg">
+            <p className="mt-4 text-base leading-relaxed text-text-secondary sm:text-lg">
               At IyaGrow Technologies, we focus on understanding how your
               business works before designing the right digital solution.
               From improving everyday operations to building entirely new
               products, we help transform business requirements into
               purposeful software.
             </p>
-            <p className="mt-4 text-base leading-relaxed text-graphite/60 sm:text-lg">
+            <p className="mt-4 text-base leading-relaxed text-text-secondary sm:text-lg">
               Our goal is simple: make technology useful, practical, and
               ready to grow with your business.
             </p>
             <Link
               to="/about"
-              className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-bold text-forest hover:text-mint"
+              className="mt-6 inline-flex w-fit items-center gap-2 text-sm font-bold text-primary transition-colors hover:text-primary-hover"
             >
               Discover What We Do
               <ArrowRight size={16} />
@@ -255,13 +255,13 @@ export default function Home() {
       </Section>
 
       {/* SERVICES */}
-      <Section bg="platinum" className="py-20 lg:py-28">
+      <Section bg="surface" className="border-y border-border py-20 lg:py-28">
         <Reveal className="mx-auto max-w-2xl text-center">
           <Eyebrow center>Our Services</Eyebrow>
-          <h2 className="text-3xl font-display font-bold tracking-tight text-graphite sm:text-4xl">
+          <h2 className="text-3xl font-display font-bold tracking-tight text-text sm:text-4xl">
             Digital Solutions. Built for Real Business Needs.
           </h2>
-          <p className="mt-4 text-base text-graphite/60 sm:text-lg">
+          <p className="mt-4 text-base text-text-secondary sm:text-lg">
             Whether you&rsquo;re launching a new idea, improving an existing
             system, or automating everyday operations, we help you identify
             and build the right solution.
@@ -280,27 +280,27 @@ export default function Home() {
                 <SpotlightCard
                   as={Link}
                   to={`/services#${service.id}`}
-                  className="flex h-full flex-col overflow-hidden rounded-3xl border border-graphite/10 bg-white p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-forest/20 hover:shadow-[0_20px_40px_-18px_rgba(12,69,40,0.22)]"
+                  className="flex h-full flex-col overflow-hidden rounded-3xl border border-border bg-bg p-7 transition-all duration-300 hover:-translate-y-1.5 hover:border-primary/40 hover:shadow-[0_20px_40px_-18px_rgba(0,0,0,0.6)]"
                 >
                   <div className="relative flex items-start justify-between">
                     <motion.div
                       whileHover={{ rotate: -6, scale: 1.08 }}
                       transition={{ type: "spring", stiffness: 300, damping: 15 }}
-                      className="flex h-12 w-12 items-center justify-center rounded-2xl bg-forest/[0.07] text-forest transition-colors duration-300 group-hover:bg-forest group-hover:text-white"
+                      className="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary-subtle text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-on-primary"
                     >
                       <Icon size={22} />
                     </motion.div>
-                    <span className="font-mono text-xs font-medium text-graphite/25">
+                    <span className="font-mono text-xs font-medium text-text-muted">
                       {service.number}
                     </span>
                   </div>
-                  <h3 className="relative mt-5 text-lg font-bold text-graphite">
+                  <h3 className="relative mt-5 text-lg font-bold text-text">
                     {service.title}
                   </h3>
-                  <p className="relative mt-2 flex-1 text-sm leading-relaxed text-graphite/55">
+                  <p className="relative mt-2 flex-1 text-sm leading-relaxed text-text-secondary">
                     {service.summary}
                   </p>
-                  <span className="relative mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-forest">
+                  <span className="relative mt-5 inline-flex items-center gap-1.5 text-sm font-bold text-primary">
                     Learn more
                     <ArrowRight
                       size={15}
@@ -324,10 +324,10 @@ export default function Home() {
       <Section className="py-20 lg:py-28">
         <Reveal className="mx-auto max-w-2xl text-center">
           <Eyebrow center>Our Approach</Eyebrow>
-          <h2 className="text-3xl font-display font-bold tracking-tight text-graphite sm:text-4xl">
+          <h2 className="text-3xl font-display font-bold tracking-tight text-text sm:text-4xl">
             From Business Challenge to Working Solution.
           </h2>
-          <p className="mt-4 text-base text-graphite/60 sm:text-lg">
+          <p className="mt-4 text-base text-text-secondary sm:text-lg">
             Good technology starts with the right questions. Our process
             focuses on understanding your needs, defining the scope, and
             developing a solution with a clear purpose.
@@ -347,18 +347,18 @@ export default function Home() {
                   whileInView={{ opacity: 1, scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.4, delay: index * 0.1 + 0.15 }}
-                  className="font-mono text-3xl font-medium text-forest/20"
+                  className="font-mono text-3xl font-medium text-primary/40"
                 >
                   {item.step}
                 </motion.span>
                 {index < process.length - 1 && (
-                  <span className="hidden h-px flex-1 bg-graphite/10 lg:block" />
+                  <span className="hidden h-px flex-1 bg-border lg:block" />
                 )}
               </div>
-              <h3 className="mt-4 text-lg font-bold text-graphite">
+              <h3 className="mt-4 text-lg font-bold text-text">
                 {item.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-graphite/55">
+              <p className="mt-2 text-sm leading-relaxed text-text-secondary">
                 {item.desc}
               </p>
             </RevealItem>
@@ -373,14 +373,14 @@ export default function Home() {
       </Section>
 
       {/* WHY IYAGROW */}
-      <Section bg="graphite" className="py-20 lg:py-28">
+      <Section bg="surface" className="border-y border-border py-20 lg:py-28">
         <div className="grid grid-cols-1 gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-10">
           <Reveal direction="left">
-            <Eyebrow light>Why IyaGrow</Eyebrow>
-            <h2 className="text-3xl font-display font-bold tracking-tight text-white sm:text-4xl">
+            <Eyebrow>Why IyaGrow</Eyebrow>
+            <h2 className="text-3xl font-display font-bold tracking-tight text-text sm:text-4xl">
               Practical Thinking. Purposeful Engineering.
             </h2>
-            <p className="mt-5 max-w-sm text-base leading-relaxed text-white/55">
+            <p className="mt-5 max-w-sm text-base leading-relaxed text-text-secondary">
               We build technology the way a trusted partner would — with
               clarity, transparency, and a focus on what actually moves your
               business forward.
@@ -391,12 +391,12 @@ export default function Home() {
             {whyUs.map((item) => (
               <RevealItem
                 key={item.title}
-                className="rounded-2xl border border-white/10 bg-white/[0.04] p-6 transition-colors hover:border-mint/40 hover:bg-white/[0.06]"
+                className="rounded-2xl border border-border bg-bg/70 p-6 transition-colors hover:border-primary/50 hover:bg-surface-hover"
               >
-                <h3 className="text-base font-bold text-white">
+                <h3 className="text-base font-bold text-text">
                   {item.title}
                 </h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/55">
+                <p className="mt-2 text-sm leading-relaxed text-text-secondary">
                   {item.desc}
                 </p>
               </RevealItem>
@@ -409,10 +409,10 @@ export default function Home() {
       <Section className="py-20 lg:py-28">
         <Reveal className="mx-auto max-w-2xl text-center">
           <Eyebrow center>Who We Work With</Eyebrow>
-          <h2 className="text-3xl font-display font-bold tracking-tight text-graphite sm:text-4xl">
+          <h2 className="text-3xl font-display font-bold tracking-tight text-text sm:text-4xl">
             Technology for Businesses Ready to Grow.
           </h2>
-          <p className="mt-4 text-base text-graphite/60 sm:text-lg">
+          <p className="mt-4 text-base text-text-secondary sm:text-lg">
             We help businesses explore, build, and improve digital solutions
             across different industries.
           </p>
@@ -421,21 +421,21 @@ export default function Home() {
         <RevealGroup
           as="div"
           stagger={0.06}
-          className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-graphite/10 bg-graphite/10 sm:grid-cols-2 lg:grid-cols-3"
+          className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-3xl border border-border bg-border sm:grid-cols-2 lg:grid-cols-3"
         >
           {industries.map((item) => (
-            <RevealItem key={item.title} className="bg-white p-8 transition-colors hover:bg-platinum">
-              <h3 className="text-base font-bold text-graphite">
+            <RevealItem key={item.title} className="bg-surface p-8 transition-colors hover:bg-surface-hover">
+              <h3 className="text-base font-bold text-text">
                 {item.title}
               </h3>
-              <p className="mt-2 text-sm leading-relaxed text-graphite/55">
+              <p className="mt-2 text-sm leading-relaxed text-text-secondary">
                 {item.desc}
               </p>
             </RevealItem>
           ))}
         </RevealGroup>
 
-        <p className="mt-10 text-center text-sm text-graphite/50">
+        <p className="mt-10 text-center text-sm text-text-secondary">
           Whether you&rsquo;re starting from scratch or improving an existing
           operation, we can discuss the right approach for your needs.
         </p>
@@ -447,14 +447,14 @@ export default function Home() {
       </Section>
 
       {/* FAQ */}
-      <Section bg="platinum" className="py-20 lg:py-28">
+      <Section bg="surface" className="border-t border-border py-20 lg:py-28">
         <div className="mx-auto grid max-w-5xl grid-cols-1 gap-12 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal direction="left">
             <Eyebrow>FAQ</Eyebrow>
-            <h2 className="text-3xl font-display font-bold tracking-tight text-graphite sm:text-4xl">
+            <h2 className="text-3xl font-display font-bold tracking-tight text-text sm:text-4xl">
               Frequently Asked Questions
             </h2>
-            <p className="mt-4 text-sm leading-relaxed text-graphite/55">
+            <p className="mt-4 text-sm leading-relaxed text-text-secondary">
               Can&rsquo;t find what you&rsquo;re looking for?
             </p>
             <Button to="/contact" variant="secondary" className="mt-4">

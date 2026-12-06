@@ -24,7 +24,7 @@ export default function App() {
   const location = useLocation();
 
   return (
-    <div className="flex min-h-screen flex-col bg-white">
+    <div className="flex min-h-screen flex-col overflow-x-clip bg-bg text-text">
       <div className="grain-overlay" aria-hidden="true" />
       <ScrollProgress />
       <ScrollToTop />

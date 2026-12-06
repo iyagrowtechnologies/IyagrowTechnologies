@@ -5,12 +5,27 @@
   --font-display: "Space Grotesk", "Plus Jakarta Sans", ui-sans-serif, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, monospace;
 
-  --color-forest: #0c4528;
-  --color-forest-dark: #082f1b;
-  --color-mint: #228b53;
-  --color-mint-light: #3fae70;
-  --color-graphite: #181c1b;
-  --color-platinum: #f4f6f5;
+  /* Core & supporting dark-green palette tokens */
+  --color-bg: #0a192f;
+  --color-surface: #112240;
+  --color-surface-hover: #172a4d;
+  --color-border: #233554;
+
+  --color-primary: #14b165;
+  --color-primary-hover: #0f9455;
+  --color-primary-active: #0b7a47;
+  --color-primary-subtle: rgba(20, 177, 101, 0.12);
+  --color-on-primary: #0a192f;
+
+  --color-text: #ffffff;
+  --color-text-secondary: rgba(255, 255, 255, 0.7);
+  --color-text-muted: rgba(255, 255, 255, 0.45);
+
+  --color-error: #ff5a5f;
+  --color-warning: #f5a524;
+  --color-success: #14b165;
+  --color-info: #4da3ff;
+
   --color-white: #ffffff;
 
   --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
@@ -18,22 +33,48 @@
 
 html {
   scroll-behavior: smooth;
+  color-scheme: dark;
+  scrollbar-color: var(--color-border) var(--color-bg);
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 9999px;
+  border: 2px solid var(--color-bg);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-surface-hover);
 }
 
 body {
-  background-color: var(--color-white);
-  color: var(--color-graphite);
+  background-color: var(--color-bg);
+  color: var(--color-text);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
 
 ::selection {
-  background-color: var(--color-mint);
-  color: var(--color-white);
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
 }
 
-/* Subtle film-grain layer for depth on dark/forest sections */
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Subtle film-grain layer for depth on dark sections */
 .grain-overlay {
   position: fixed;
   inset: 0;
@@ -48,10 +89,9 @@ body {
 .text-gradient-brand {
   background-image: linear-gradient(
     100deg,
-    var(--color-forest) 0%,
-    var(--color-mint) 45%,
-    var(--color-mint-light) 60%,
-    var(--color-forest) 100%
+    var(--color-primary) 0%,
+    var(--color-text) 50%,
+    var(--color-primary) 100%
   );
   background-size: 250% 100%;
   -webkit-background-clip: text;

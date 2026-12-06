@@ -5,7 +5,7 @@ export default function FAQAccordion({ faqs }) {
   const [openIndex, setOpenIndex] = useState(0);
 
   return (
-    <div className="divide-y divide-graphite/10 border-t border-b border-graphite/10">
+    <div className="divide-y divide-border border-t border-b border-border">
       {faqs.map((item, index) => {
         const isOpen = openIndex === index;
         return (
@@ -18,7 +18,7 @@ export default function FAQAccordion({ faqs }) {
             >
               <span
                 className={`font-display text-base font-semibold transition-colors sm:text-lg ${
-                  isOpen ? "text-forest" : "text-graphite group-hover:text-forest"
+                  isOpen ? "text-primary" : "text-text group-hover:text-primary"
                 }`}
               >
                 {item.q}
@@ -26,8 +26,8 @@ export default function FAQAccordion({ faqs }) {
               <span
                 className={`flex h-8 w-8 flex-none items-center justify-center rounded-full border transition-all duration-300 ${
                   isOpen
-                    ? "rotate-45 border-forest bg-forest text-white"
-                    : "border-graphite/15 text-graphite group-hover:border-forest/40 group-hover:text-forest"
+                    ? "rotate-45 border-primary bg-primary text-on-primary"
+                    : "border-border text-text group-hover:border-primary/50 group-hover:text-primary"
                 }`}
               >
                 <Plus size={16} />
@@ -39,7 +39,7 @@ export default function FAQAccordion({ faqs }) {
               }`}
             >
               <div className="overflow-hidden">
-                <p className="max-w-3xl pb-6 text-sm leading-relaxed text-graphite/60 sm:text-base">
+                <p className="max-w-3xl pb-6 text-sm leading-relaxed text-text-secondary sm:text-base">
                   {item.a}
                 </p>
               </div>

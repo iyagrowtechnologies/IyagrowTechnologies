@@ -151,7 +151,7 @@ function ArrowButton({ direction, onClick }) {
       type="button"
       onClick={onClick}
       aria-label={direction === "left" ? "Scroll left" : "Scroll right"}
-      className={`absolute top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full bg-white text-forest shadow-[0_8px_24px_-8px_rgba(12,69,40,0.35)] transition-all duration-200 hover:scale-110 hover:bg-forest hover:text-white active:scale-95 sm:h-12 sm:w-12 ${
+      className={`absolute top-1/2 z-30 flex h-10 w-10 -translate-y-1/2 items-center justify-center rounded-full border border-border bg-surface text-primary shadow-[0_8px_24px_-8px_rgba(0,0,0,0.6)] transition-all duration-200 hover:scale-110 hover:border-primary hover:bg-primary hover:text-on-primary active:scale-95 sm:h-12 sm:w-12 ${
         direction === "left" ? "left-2 sm:left-4 lg:left-8" : "right-2 sm:right-4 lg:right-8"
       }`}
     >

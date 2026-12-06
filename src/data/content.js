@@ -9,6 +9,7 @@ export const brand = {
   email: "iyagrowtechnologies@gmail.com",
   whatsappUAE: "https://wa.me/971563088846",
   whatsappIndia: "https://wa.me/919746855250",
+  instagram: "https://www.instagram.com/iyagrowtech?dmpr=ejRvaXBjNW1oMTIy",
 };
 
 export const team = [

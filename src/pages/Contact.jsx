@@ -60,14 +60,14 @@ export default function Contact() {
             initial={{ scale: 0 }}
             animate={{ scale: 1 }}
             transition={{ delay: 0.15, type: "spring", stiffness: 300, damping: 16 }}
-            className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-mint/10 text-mint"
+            className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary-subtle text-primary"
           >
             <CheckCircle2 size={32} />
           </motion.div>
-          <h1 className="mt-6 text-2xl font-bold text-graphite sm:text-3xl">
+          <h1 className="mt-6 text-2xl font-bold text-text sm:text-3xl">
             Thank you for contacting IyaGrow Technologies.
           </h1>
-          <p className="mt-3 text-base text-graphite/60">
+          <p className="mt-3 text-base text-text-secondary">
             Your enquiry has been submitted successfully. Your email client
             should have opened with your details pre-filled &mdash; please
             hit send so our team receives it. We&rsquo;ll get back to you
@@ -79,7 +79,7 @@ export default function Contact() {
               setForm(initialForm);
               setSubmitted(false);
             }}
-            className="mt-8 text-sm font-bold text-forest hover:text-mint"
+            className="mt-8 text-sm font-bold text-primary transition-colors hover:text-primary-hover"
           >
             Send another enquiry
           </button>
@@ -92,15 +92,15 @@ export default function Contact() {
     <>
       <Section className="relative overflow-hidden pt-16 pb-20 lg:pt-20 lg:pb-28">
         <div
-          className="pointer-events-none absolute -top-32 right-[-10%] h-[480px] w-[480px] rounded-full bg-mint/10 blur-3xl"
+          className="pointer-events-none absolute -top-32 right-[-10%] h-[480px] w-[480px] rounded-full bg-primary/10 blur-3xl"
           aria-hidden="true"
         />
         <Reveal className="relative mx-auto max-w-2xl text-center">
           <Eyebrow center>Contact Us</Eyebrow>
-          <h1 className="text-4xl font-display font-bold tracking-tight text-graphite sm:text-5xl">
+          <h1 className="text-4xl font-display font-bold tracking-tight text-text sm:text-5xl">
             Let&rsquo;s Talk About Your Project.
           </h1>
-          <p className="mt-5 text-base leading-relaxed text-graphite/60 sm:text-lg">
+          <p className="mt-5 text-base leading-relaxed text-text-secondary sm:text-lg">
             Have an idea or a business challenge to solve? Share a few
             details so we can understand your requirements and discuss the
             next steps.
@@ -114,16 +114,16 @@ export default function Contact() {
               <motion.a
                 whileHover={{ y: -3 }}
                 href={`mailto:${brand.email}`}
-                className="flex items-start gap-4 rounded-2xl border border-graphite/10 bg-white p-5 transition-colors hover:border-forest/25"
+                className="flex items-start gap-4 rounded-2xl border border-border bg-surface p-5 transition-colors hover:border-primary/50 hover:bg-surface-hover"
               >
-                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-forest/[0.08] text-forest">
+                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-primary-subtle text-primary">
                   <Mail size={19} />
                 </span>
-                <span>
-                  <span className="block text-xs font-bold tracking-wide text-graphite/40 uppercase">
+                <span className="min-w-0">
+                  <span className="block text-xs font-bold tracking-wide text-text-secondary uppercase">
                     Business Email
                   </span>
-                  <span className="mt-1 block text-sm font-semibold text-graphite">
+                  <span className="mt-1 block break-all text-sm font-semibold text-text sm:break-normal">
                     {brand.email}
                   </span>
                 </span>
@@ -134,16 +134,16 @@ export default function Contact() {
               <motion.a
                 whileHover={{ y: -3 }}
                 href={`tel:${brand.phoneUAEHref}`}
-                className="flex items-start gap-4 rounded-2xl border border-graphite/10 bg-white p-5 transition-colors hover:border-forest/25"
+                className="flex items-start gap-4 rounded-2xl border border-border bg-surface p-5 transition-colors hover:border-primary/50 hover:bg-surface-hover"
               >
-                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-forest/[0.08] text-forest">
+                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-primary-subtle text-primary">
                   <Phone size={19} />
                 </span>
                 <span>
-                  <span className="block text-xs font-bold tracking-wide text-graphite/40 uppercase">
+                  <span className="block text-xs font-bold tracking-wide text-text-secondary uppercase">
                     UAE / WhatsApp
                   </span>
-                  <span className="mt-1 block text-sm font-semibold text-graphite">
+                  <span className="mt-1 block text-sm font-semibold text-text">
                     {brand.phoneUAE}
                   </span>
                 </span>
@@ -154,16 +154,16 @@ export default function Contact() {
               <motion.a
                 whileHover={{ y: -3 }}
                 href={`tel:${brand.phoneIndiaHref}`}
-                className="flex items-start gap-4 rounded-2xl border border-graphite/10 bg-white p-5 transition-colors hover:border-forest/25"
+                className="flex items-start gap-4 rounded-2xl border border-border bg-surface p-5 transition-colors hover:border-primary/50 hover:bg-surface-hover"
               >
-                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-forest/[0.08] text-forest">
+                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-primary-subtle text-primary">
                   <Phone size={19} />
                 </span>
                 <span>
-                  <span className="block text-xs font-bold tracking-wide text-graphite/40 uppercase">
+                  <span className="block text-xs font-bold tracking-wide text-text-secondary uppercase">
                     India / WhatsApp
                   </span>
-                  <span className="mt-1 block text-sm font-semibold text-graphite">
+                  <span className="mt-1 block text-sm font-semibold text-text">
                     {brand.phoneIndia}
                   </span>
                 </span>
@@ -171,15 +171,15 @@ export default function Contact() {
             </RevealItem>
 
             <RevealItem>
-              <div className="flex items-start gap-4 rounded-2xl border border-graphite/10 bg-white p-5">
-                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-forest/[0.08] text-forest">
+              <div className="flex items-start gap-4 rounded-2xl border border-border bg-surface p-5">
+                <span className="flex h-11 w-11 flex-none items-center justify-center rounded-xl bg-primary-subtle text-primary">
                   <MapPin size={19} />
                 </span>
                 <span>
-                  <span className="block text-xs font-bold tracking-wide text-graphite/40 uppercase">
+                  <span className="block text-xs font-bold tracking-wide text-text-secondary uppercase">
                     Serving
                   </span>
-                  <span className="mt-1 block text-sm font-semibold text-graphite">
+                  <span className="mt-1 block text-sm font-semibold text-text">
                     UAE · India · Global Markets
                   </span>
                 </span>
@@ -193,7 +193,7 @@ export default function Contact() {
             direction="right"
             delay={0.1}
             onSubmit={handleSubmit}
-            className="rounded-3xl border border-graphite/10 bg-white p-6 sm:p-9"
+            className="rounded-3xl border border-border bg-surface p-6 sm:p-9"
           >
             <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
               <Field label="Full Name" required>
@@ -290,7 +290,7 @@ export default function Contact() {
               type="submit"
               whileHover={{ y: -2 }}
               whileTap={{ scale: 0.97 }}
-              className="mt-8 w-full rounded-full bg-forest px-6 py-3.5 text-sm font-bold text-white transition-colors duration-200 hover:bg-forest-dark"
+              className="mt-8 w-full rounded-full bg-primary px-6 py-3.5 text-sm font-bold text-on-primary transition-colors duration-200 hover:bg-primary-hover active:bg-primary-active focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
             >
               Send Project Enquiry
             </motion.button>
@@ -302,13 +302,13 @@ export default function Contact() {
 }
 
 const inputClass =
-  "w-full rounded-xl border border-graphite/15 bg-white px-4 py-3 text-sm text-graphite placeholder:text-graphite/35 outline-none transition-colors focus:border-forest";
+  "w-full rounded-xl border border-border bg-bg px-4 py-3 text-sm text-text placeholder:text-text-muted outline-none transition-colors focus:border-primary focus:ring-2 focus:ring-primary/25 disabled:cursor-not-allowed disabled:opacity-50";
 
 function Field({ label, required, className = "", children }) {
   return (
     <label className={`block ${className}`}>
-      <span className="mb-1.5 block text-xs font-bold tracking-wide text-graphite/50 uppercase">
-        {label} {required && <span className="text-mint">*</span>}
+      <span className="mb-1.5 block text-xs font-bold tracking-wide text-text-secondary uppercase">
+        {label} {required && <span className="text-primary">*</span>}
       </span>
       {children}
     </label>

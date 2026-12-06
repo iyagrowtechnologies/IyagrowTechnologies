@@ -1,4 +1,4 @@
-export function SpotlightGlow({ color = "rgba(34, 139, 83, 0.14)", size = 420 }) {
+export function SpotlightGlow({ color = "rgba(20, 177, 101, 0.12)", size = 420 }) {
   return (
     <span
       aria-hidden="true"

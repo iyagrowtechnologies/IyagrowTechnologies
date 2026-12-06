@@ -6,15 +6,16 @@ const MotionAnchor = motion.create("a");
 const MotionButton = motion.create("button");
 
 const base =
-  "relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full px-6 py-3 text-sm font-semibold transition-colors duration-200 whitespace-nowrap";
+  "relative inline-flex max-w-full items-center justify-center gap-2 overflow-hidden rounded-full px-6 py-3 text-center text-sm font-semibold transition-colors duration-200 sm:whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary";
 
 const variants = {
   primary:
-    "bg-gradient-to-b from-[#12532f] to-forest text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.14),0_8px_24px_-8px_rgba(12,69,40,0.6)] hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.18),0_12px_32px_-8px_rgba(12,69,40,0.65)]",
+    "bg-primary text-on-primary shadow-[0_8px_24px_-8px_rgba(0,0,0,0.55)] hover:bg-primary-hover active:bg-primary-active hover:shadow-[0_12px_32px_-8px_rgba(0,0,0,0.65)]",
   secondary:
-    "border border-graphite/15 text-graphite hover:border-forest/40 hover:text-forest bg-white",
-  ghostLight: "border border-white/30 text-white hover:bg-white/10",
-  mint: "bg-gradient-to-b from-mint-light to-mint text-white shadow-[inset_0_1px_0_0_rgba(255,255,255,0.2),0_8px_24px_-8px_rgba(34,139,83,0.55)] hover:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.25),0_12px_30px_-6px_rgba(34,139,83,0.6)]",
+    "border border-border text-text bg-surface hover:bg-surface-hover hover:border-primary/50 hover:text-primary",
+  ghostLight:
+    "border border-border text-text hover:bg-surface-hover hover:border-primary/40",
+  mint: "bg-primary text-on-primary shadow-[0_8px_24px_-8px_rgba(0,0,0,0.55)] hover:bg-primary-hover active:bg-primary-active hover:shadow-[0_12px_30px_-6px_rgba(0,0,0,0.65)]",
 };
 
 const magneticVariants = new Set(["primary", "mint"]);
@@ -55,18 +56,18 @@ export default function Button({
 
   const interactionProps = isMagnetic
     ? {
-        style: magnetic.style,
-        onMouseMove: magnetic.onMouseMove,
-        onMouseLeave: magnetic.onMouseLeave,
-        whileHover: { scale: 1.035 },
-        whileTap: { scale: 0.94 },
-        transition: { type: "spring", stiffness: 420, damping: 24 },
-      }
+      style: magnetic.style,
+      onMouseMove: magnetic.onMouseMove,
+      onMouseLeave: magnetic.onMouseLeave,
+      whileHover: { scale: 1.035 },
+      whileTap: { scale: 0.94 },
+      transition: { type: "spring", stiffness: 420, damping: 24 },
+    }
     : {
-        whileHover: { y: -2 },
-        whileTap: { scale: 0.96, y: 0 },
-        transition: { type: "spring", stiffness: 500, damping: 30 },
-      };
+      whileHover: { y: -2 },
+      whileTap: { scale: 0.96, y: 0 },
+      transition: { type: "spring", stiffness: 500, damping: 30 },
+    };
 
   const content = (
     <>

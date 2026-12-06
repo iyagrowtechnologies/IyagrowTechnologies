@@ -44,14 +44,14 @@ export default function Navbar() {
     <header
       className={`sticky top-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-white/90 shadow-[0_1px_0_0_rgba(24,28,27,0.06)] backdrop-blur-md"
-          : "bg-white/0"
+          ? "border-b border-border/70 bg-surface/90 shadow-[0_4px_24px_-8px_rgba(0,0,0,0.5)] backdrop-blur-md"
+          : "bg-bg/0"
       }`}
     >
       <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-10">
         <NavLink to="/" onClick={() => setOpen(false)}>
           <motion.div whileHover={{ scale: 1.03 }} whileTap={{ scale: 0.97 }}>
-            <Logo />
+            <Logo variant="light" />
           </motion.div>
         </NavLink>
 
@@ -63,14 +63,14 @@ export default function Navbar() {
                 key={item.to}
                 to={item.to}
                 className={`relative py-1 text-sm font-semibold transition-colors ${
-                  isActive ? "text-forest" : "text-graphite/70 hover:text-forest"
+                  isActive ? "text-primary" : "text-text-secondary hover:text-primary"
                 }`}
               >
                 {item.label}
                 {isActive && (
                   <motion.span
                     layoutId="nav-underline"
-                    className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-mint"
+                    className="absolute inset-x-0 -bottom-1 h-0.5 rounded-full bg-primary"
                     transition={{ type: "spring", stiffness: 420, damping: 32 }}
                   />
                 )}
@@ -88,7 +88,7 @@ export default function Navbar() {
         <motion.button
           type="button"
           whileTap={{ scale: 0.9 }}
-          className="relative inline-flex h-10 w-10 items-center justify-center rounded-full text-graphite lg:hidden"
+          className="relative inline-flex h-10 w-10 items-center justify-center rounded-full text-text hover:text-primary lg:hidden"
           onClick={() => setOpen((v) => !v)}
           aria-label="Toggle menu"
         >
@@ -128,7 +128,7 @@ export default function Navbar() {
             initial="hidden"
             animate="show"
             exit="exit"
-            className="overflow-hidden border-t border-graphite/10 bg-white lg:hidden"
+            className="overflow-hidden border-t border-border bg-surface lg:hidden"
           >
             <div className="px-6 pt-4 pb-8">
               <nav className="flex flex-col gap-1">
@@ -140,8 +140,8 @@ export default function Navbar() {
                       className={({ isActive }) =>
                         `block rounded-xl px-3 py-3 text-base font-semibold transition-colors ${
                           isActive
-                            ? "bg-platinum text-forest"
-                            : "text-graphite/80 hover:bg-platinum"
+                            ? "bg-primary-subtle text-primary"
+                            : "text-text-secondary hover:bg-surface-hover hover:text-text"
                         }`
                       }
                     >

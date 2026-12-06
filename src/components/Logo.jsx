@@ -1,5 +1,5 @@
-export default function Logo({ variant = "dark", className = "" }) {
-  const src = variant === "light" ? "/logo-white.png" : "/logo.png";
+export default function Logo({ variant = "light", className = "" }) {
+  const src = variant === "light" ? "/logo-white.svg" : "/logo.png";
 
   return (
     <img
