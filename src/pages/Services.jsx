@@ -64,12 +64,17 @@ export default function Services() {
         >
           {services.map((service) => (
             <RevealItem key={service.id}>
-              <a
-                href={`#${service.id}`}
-                className="inline-flex items-center rounded-full border border-border bg-surface px-4 py-2 text-xs font-semibold text-text-secondary transition-colors hover:border-primary/50 hover:bg-surface-hover hover:text-primary"
+              <button
+                type="button"
+                onClick={() =>
+                  document
+                    .getElementById(service.id)
+                    ?.scrollIntoView({ behavior: "smooth", block: "start" })
+                }
+                className="inline-flex cursor-pointer items-center rounded-full border border-border bg-surface px-4 py-2 text-xs font-semibold text-text-secondary transition-colors hover:border-primary/50 hover:bg-surface-hover hover:text-primary"
               >
                 {service.title}
-              </a>
+              </button>
             </RevealItem>
           ))}
         </RevealGroup>
